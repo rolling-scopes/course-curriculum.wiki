@@ -7,9 +7,9 @@
 
 - [Course Overview. Git basics.](https://github.com/rolling-scopes/front-end-course/wiki/Lecture:-Course-Overview.-Git-basics.)
 - [HTML & CSS Basics] (https://github.com/rolling-scopes/front-end-course/wiki/Lecture:-HTML-&-CSS-Basics)
-- [HTML Day II. Box model](https://github.com/rolling-scopes/front-end-course/wiki/Lecture:-HTML-Day-II.-Box-model)
-- Lecture 4
-- Lecture 5
+- [HTML Day II. Box model] (https://github.com/rolling-scopes/front-end-course/wiki/Lecture:-HTML-Day-II.-Box-model)
+- [Git] (https://github.com/rolling-scopes/front-end-course/wiki/Lecture:-Git)
+- [Sublime Text. Web Typography] (https://github.com/rolling-scopes/front-end-course/wiki/Lecture:-Sublime-Text.-Web-typography)
 - Lecture 6 
 - Lecture 7
 - Lecture 8
@@ -69,4 +69,4 @@
 
 ![Feedback](https://github.com/rolling-scopes/course-curriculum/blob/master/img/feedback.png)**Feedback**
 
-[Click here to leave feedback](https://github.com/rolling-scopes-school/tasks/tree/master)
+[Click here to leave feedback](https://docs.google.com/forms/d/1F4NeS0oBq-CY805aqiPVp6CIrl4_nIYJ7Z_vUcMOFrQ/viewform)
